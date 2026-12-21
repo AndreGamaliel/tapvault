@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TapVault</string>
+    <string name="hce_description">TapVault Type-4A NDEF &amp; Scripted HCE</string>
+    <string name="hce_group_description">TapVault Virtual Tags</string>
+</resources>
